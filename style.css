@@ -1,0 +1,15 @@
+table,td,th{
+    border: 1.5px solid black;
+    border-collapse: collapse;
+}
+
+body{
+text-align: center;
+}
+table{
+    margin:150px auto;
+}
+
+select{
+    width:170px;
+}

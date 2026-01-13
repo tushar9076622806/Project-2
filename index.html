@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+    <h1>Student Management</h1>
+    <!-- <div>
+        <input type="text" placeholder="Enter the Task">
+        <ul>
+            <li> <span>Eat</span> <button>Delete</button></li>
+            <li> <span>Sleep</span> <button>Delete</button></li>
+        </ul>
+    </div> -->
+ 
+   <form action="">
+    <label for="name">Name :</label>
+        <input type="text" placeholder="Enter the name" name="name" id="name">
+        <br>
+        <br>
+            <label for="name">Email :</label>
+
+        <input type="email" placeholder="Enter the email" name="email" id="email">
+        <br>
+        <br>
+        <label for="cousre">Course :</label>
+        <select name="Course" id="course">
+            <option value="" selected>select</option>
+            <option value="Btech">Btech</option>
+            <option value="MCA">MCA</option>
+            <option value="BCA">BCA</option>
+        </select>
+        <br>
+        <br>
+        <label for="year">Year : &nbsp;&nbsp;</label>
+        <select name="Year" id="year">
+            <option value="">--select--</option>
+        </select>
+       <br>
+       <br>
+       <button type="submit" id="submit">ADD STUDENT</button>
+   </form>
+
+
+   <table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Course</th>
+            <th>Year</th>
+            <th>Action</th>
+            <th>Edit</th>
+        </tr>
+    </thead>
+    <tbody>
+
+    </tbody>
+   </table>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
